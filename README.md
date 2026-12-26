@@ -1,25 +1,25 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Jaderest" />
+  <img src="./assets/header.svg?v=2" width="100%" alt="Jaderest" />
 </p>
 
 <p align="center">
-  <img src="./assets/focus.svg" width="100%" alt="关注方向：客户端与全栈、图形学" />
+  <img src="./assets/focus.svg?v=2" width="100%" alt="关注方向：客户端与全栈、图形学" />
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider.svg?v=2" width="100%" alt="" />
 </p>
 
 <p align="center">
-  <img src="./assets/projects-head.svg" width="100%" alt="精选项目" />
+  <img src="./assets/projects-head.svg?v=2" width="100%" alt="精选项目" />
   <br />
   <a href="https://github.com/Jaderest/PvZ">
-    <img src="./assets/project-pvz.svg" width="100%" alt="PvZ — Rust 与 Bevy 实现的植物大战僵尸" />
+    <img src="./assets/project-pvz.svg?v=2" width="100%" alt="PvZ — Rust 与 Bevy 实现的植物大战僵尸" />
   </a>
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider.svg?v=2" width="100%" alt="" />
 </p>
 
 <p align="center">
