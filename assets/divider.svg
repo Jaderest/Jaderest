@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 16" width="840" height="16" role="presentation">
   <defs>
-    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="840" y2="8">
-      <stop offset="0%" stop-color="#FAFBF9" stop-opacity="0" />
-      <stop offset="18%" stop-color="#D4E4E1" stop-opacity="0.95" />
-      <stop offset="50%" stop-color="#B9CECB" stop-opacity="0.9" />
-      <stop offset="82%" stop-color="#E8D8DE" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#FAFBF9" stop-opacity="0" />
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="44" y1="8" x2="796" y2="8">
+      <stop offset="0%" stop-color="#D4E4E1" stop-opacity="0" />
+      <stop offset="18%" stop-color="#C6DBD7" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#A8C2BE" stop-opacity="0.9" />
+      <stop offset="82%" stop-color="#DECBD3" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#EFE3E7" stop-opacity="0" />
     </linearGradient>
   </defs>
-  <rect x="0" y="7.5" width="840" height="1" fill="url(#line)" />
-  <circle cx="420" cy="8" r="2.4" fill="#92B2AF" fill-opacity="0.7" />
+  <rect x="44" y="7.4" width="752" height="1.2" rx="0.6" fill="url(#line)" />
+  <circle cx="420" cy="8" r="2.5" fill="#92B2AF" fill-opacity="0.72" />
 </svg>
