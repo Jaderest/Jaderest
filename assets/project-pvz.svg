@@ -17,14 +17,14 @@
     <rect width="840" height="112" fill="url(#cardBg)" />
     <rect width="840" height="112" fill="url(#cornerGlow)" />
 
-    <text x="36" y="48" fill="#425557" font-size="22" font-weight="500" letter-spacing="0.4" font-family="ui-sans-serif, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">PvZ</text>
+    <text x="44" y="48" fill="#425557" font-size="22" font-weight="500" letter-spacing="0.4" font-family="ui-sans-serif, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">PvZ</text>
 
-    <rect x="92" y="28" width="96" height="26" rx="13" fill="#F1F5F4" stroke="#DCE5E3" stroke-width="0.8" />
-    <text x="140" y="45" text-anchor="middle" fill="#547A7B" font-size="12" letter-spacing="0.3" font-family="ui-sans-serif, -apple-system, 'PingFang SC', sans-serif">Rust · Bevy</text>
+    <rect x="100" y="28" width="96" height="26" rx="13" fill="#F1F5F4" stroke="#DCE5E3" stroke-width="0.8" />
+    <text x="148" y="45" text-anchor="middle" fill="#547A7B" font-size="12" letter-spacing="0.3" font-family="ui-sans-serif, -apple-system, 'PingFang SC', sans-serif">Rust · Bevy</text>
 
-    <text x="36" y="80" fill="#5E7173" font-size="15" letter-spacing="0.3" font-family="ui-sans-serif, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">用 Rust 与 Bevy 实现的植物大战僵尸，练习 ECS 架构与游戏循环设计。</text>
+    <text x="44" y="80" fill="#5E7173" font-size="15" letter-spacing="0.3" font-family="ui-sans-serif, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">用 Rust 与 Bevy 实现的植物大战僵尸，练习 ECS 架构与游戏循环设计。</text>
 
-    <text x="802" y="61" text-anchor="end" fill="#749B9B" font-size="16" font-family="ui-sans-serif, -apple-system, sans-serif">↗</text>
+    <text x="796" y="61" text-anchor="end" fill="#749B9B" font-size="16" font-family="ui-sans-serif, -apple-system, sans-serif">↗</text>
   </g>
 
   <rect x="0.5" y="0.5" width="839" height="111" rx="16" fill="none" stroke="#DCE5E3" stroke-width="1" />
