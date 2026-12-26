@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 52" width="840" height="52" role="img" aria-label="关注方向：客户端与全栈，图形学">
+  <text x="44" y="31" fill="#5E7173" font-size="13" font-weight="500" letter-spacing="2" font-family="ui-sans-serif, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">关注方向</text>
+
+  <circle cx="152" cy="26.5" r="3" fill="#D4E4E1" stroke="#9AB8B4" stroke-width="1" />
+  <text x="166" y="31" fill="#425557" font-size="15" letter-spacing="0.4" font-family="ui-sans-serif, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">客户端与全栈</text>
+
+  <circle cx="294" cy="26.5" r="3" fill="#EFE3E7" stroke="#CDB6C0" stroke-width="1" />
+  <text x="308" y="31" fill="#425557" font-size="15" letter-spacing="0.4" font-family="ui-sans-serif, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">图形学</text>
+</svg>
