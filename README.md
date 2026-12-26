@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg?v=2" width="100%" alt="Jaderest" />
+  <img src="./assets/header.svg?v=3" width="100%" alt="Jaderest" />
 </p>
 
 <p align="center">
