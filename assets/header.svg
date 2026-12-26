@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 208" width="840" height="208" role="img" aria-label="Jaderest">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAFBF9" />
+      <stop offset="56%" stop-color="#F4F7F6" />
+      <stop offset="100%" stop-color="#F9F3F4" />
+    </linearGradient>
+    <radialGradient id="glowJade" cx="84%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#D4E4E1" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#FAFBF9" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowMist" cx="16%" cy="94%" r="50%">
+      <stop offset="0%" stop-color="#EFE3E7" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#FAFBF9" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="839" height="207" rx="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="840" height="208" fill="url(#bg)" />
+    <rect width="840" height="208" fill="url(#glowJade)" />
+    <rect width="840" height="208" fill="url(#glowMist)" />
+
+    <path d="M 608 -18 C 646 92, 718 150, 862 172" fill="none" stroke="#B7CECA" stroke-width="1.2" stroke-opacity="0.78" />
+    <path d="M 664 -22 C 696 68, 752 112, 866 130" fill="none" stroke="#DECED4" stroke-width="1.05" stroke-opacity="0.85" />
+    <circle cx="696" cy="70" r="4.5" fill="#92B2AF" fill-opacity="0.45" />
+    <circle cx="752" cy="116" r="2.5" fill="#CDB6C0" fill-opacity="0.5" />
+
+    <line x1="52" y1="50" x2="88" y2="50" stroke="#749B9B" stroke-width="2" stroke-linecap="round" />
+
+    <text x="52" y="106" fill="#425557" font-size="40" font-weight="500" letter-spacing="2.2" font-family="ui-serif, Georgia, 'Songti SC', 'STSong', 'PingFang SC', serif">Jaderest</text>
+
+    <text x="52" y="142" fill="#5E7173" font-size="16" letter-spacing="0.5" font-family="ui-sans-serif, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">写客户端、图形与底层相关的代码，也做一些自己想玩的小东西。</text>
+    <text x="52" y="168" fill="#749B9B" font-size="14" letter-spacing="0.5" font-family="ui-sans-serif, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">偏爱清晰的结构与简洁的实现</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="839" height="207" rx="18" fill="none" stroke="#DCE5E3" stroke-width="1" />
+</svg>
