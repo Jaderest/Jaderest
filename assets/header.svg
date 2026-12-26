@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 194" width="840" height="194" role="img" aria-label="Jaderest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 176" width="840" height="176" role="img" aria-label="Jaderest">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FAFBF9" />
@@ -14,27 +14,26 @@
       <stop offset="100%" stop-color="#FAFBF9" stop-opacity="0" />
     </radialGradient>
     <clipPath id="cardClip">
-      <rect x="0.5" y="0.5" width="839" height="193" rx="18" />
+      <rect x="0.5" y="0.5" width="839" height="175" rx="18" />
     </clipPath>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <rect width="840" height="194" fill="url(#bg)" />
-    <rect width="840" height="194" fill="url(#glowJade)" />
-    <rect width="840" height="194" fill="url(#glowMist)" />
+    <rect width="840" height="176" fill="url(#bg)" />
+    <rect width="840" height="176" fill="url(#glowJade)" />
+    <rect width="840" height="176" fill="url(#glowMist)" />
 
-    <path d="M 608 -18 C 646 86, 718 142, 862 162" fill="none" stroke="#B7CECA" stroke-width="1.2" stroke-opacity="0.8" />
-    <path d="M 664 -22 C 696 64, 752 106, 866 122" fill="none" stroke="#DECED4" stroke-width="1.05" stroke-opacity="0.86" />
-    <circle cx="696" cy="66" r="4.5" fill="#92B2AF" fill-opacity="0.46" />
-    <circle cx="752" cy="110" r="2.5" fill="#CDB6C0" fill-opacity="0.52" />
+    <path d="M 608 -18 C 646 78, 718 128, 862 148" fill="none" stroke="#B7CECA" stroke-width="1.2" stroke-opacity="0.8" />
+    <path d="M 664 -22 C 696 58, 752 98, 866 112" fill="none" stroke="#DECED4" stroke-width="1.05" stroke-opacity="0.86" />
+    <circle cx="696" cy="60" r="4.5" fill="#92B2AF" fill-opacity="0.46" />
+    <circle cx="752" cy="100" r="2.5" fill="#CDB6C0" fill-opacity="0.52" />
 
     <line x1="44" y1="44" x2="80" y2="44" stroke="#749B9B" stroke-width="2" stroke-linecap="round" />
 
-    <text x="44" y="98" fill="#425557" font-size="40" font-weight="500" letter-spacing="2.2" font-family="ui-serif, Georgia, 'Songti SC', 'STSong', 'PingFang SC', serif">Jaderest</text>
+    <text x="44" y="100" fill="#425557" font-size="40" font-weight="500" letter-spacing="2.2" font-family="ui-serif, Georgia, 'Songti SC', 'STSong', 'PingFang SC', serif">Jaderest</text>
 
-    <text x="44" y="132" fill="#5E7173" font-size="16" letter-spacing="0.4" font-family="ui-sans-serif, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">写客户端与全栈相关的代码，也在探索图形学与自己想玩的小东西。</text>
-    <text x="44" y="158" fill="#749B9B" font-size="14" letter-spacing="0.4" font-family="ui-sans-serif, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">偏爱清晰的结构与简洁的实现</text>
+    <text x="44" y="136" fill="#5E7173" font-size="16" letter-spacing="0.4" font-family="ui-sans-serif, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">写客户端与全栈相关的代码，也在探索图形学与自己想玩的小东西。</text>
   </g>
 
-  <rect x="0.5" y="0.5" width="839" height="193" rx="18" fill="none" stroke="#DCE5E3" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="839" height="175" rx="18" fill="none" stroke="#DCE5E3" stroke-width="1" />
 </svg>
